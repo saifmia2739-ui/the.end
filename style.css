@@ -1,0 +1,75 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.navbar {
+    background-color: gray;
+}
+.navbar img {
+    height: 40px;
+    padding: 10px;
+}
+.navbar ul{
+    list-style: none;
+    float: right;
+}
+.navbar li{
+    float: left;
+    padding: 15px 10px
+}
+.active{
+    color: red;
+}
+header img{
+    width: 1300px;
+    hight: 300px;
+}
+.about h2,
+.course h2,
+.contact h2 {
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+.about p{
+  text-align: center;
+ color: aquamarine;
+ background-color: rgb(109, 82, 82);
+
+}
+.course div {
+    width: 30%;
+    float: left;
+}
+
+.course div img {
+    width: 100%;
+}
+
+.course div h3 {
+    text-align: center;
+}
+.contact input{
+    width: 100px;
+    padding: 2px;
+    margin: 10px;
+    
+}
+.sentBtn{
+  background-color: rgb(2, 56, 2);
+}
+footer ul,
+footer p {
+    list-style: none;
+    text-align: center;
+}
+footer li{
+    display: inline-block;
+    padding: 5px;;
+}
+footer{
+    background-color: rgb(85, 44, 44);
+
+}
+
